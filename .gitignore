@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+
+# Java package archives
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
