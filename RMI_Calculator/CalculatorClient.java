@@ -49,11 +49,13 @@ public class CalculatorClient {
 
             // Display the result returned by the server
             System.out.println("Result: " + result);
-            
+
         } catch (ArithmeticException e) {
             e.printStackTrace();
         } catch (Exception e) {
             e.printStackTrace();
         }
+
+     
     }
 }
