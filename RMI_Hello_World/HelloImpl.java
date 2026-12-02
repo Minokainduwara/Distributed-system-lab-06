@@ -1,4 +1,4 @@
-package RMI;
+package RMI_Hello_World;
 
 import java.rmi.*;
 import java.rmi.server.UnicastRemoteObject;

@@ -1,4 +1,4 @@
-package RMI;
+package RMI_Hello_World;
 import java.rmi.*;
 
 public interface HelloWorld extends Remote {
